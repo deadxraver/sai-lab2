@@ -4,14 +4,14 @@ FOOD_LIST = [
     "spicy",
     "salty",
     "sweet",
-    "meet",
+    "meat",
     "sea",
     "diet",
 ]
 
 
 def parse_user_input(string: str):
-    pattern = r"I am (\d+) years old, I like (.+), I have (\d+) rub$"
+    pattern = r"I am (\d+) years old, I like (.+) food, I have (\d+) rub$"
     match = re.search(pattern, string, re.IGNORECASE)
 
     if match:
@@ -22,6 +22,3 @@ def parse_user_input(string: str):
         return int(age_str), food, int(budget_str)
 
     return None, [], None
-
-
-print(parse_user_input(input()))
