@@ -1,13 +1,6 @@
 import re
 
-FOOD_LIST = [
-    "spicy",
-    "salty",
-    "sweet",
-    "meat",
-    "sea",
-    "diet",
-]
+FOOD_LIST = ["spicy", "salty", "sweet", "meat", "sea", "diet", "chinese"]
 
 
 def parse_user_input(string: str):
